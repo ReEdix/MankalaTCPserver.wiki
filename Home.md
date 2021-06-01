@@ -5,7 +5,6 @@ Welcome to the Mankala_game wiki!
    3. Opis funkcjonalności:
 
 gra:
-   *  kółko i krzyżyk
    *  mankala (grupa gier o charakterze przede wszystkim liczbowym)
 
                                                                  Instrukcja
